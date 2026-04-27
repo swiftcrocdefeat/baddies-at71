@@ -1,4 +1,4 @@
-
+fisch it no-ban Scripts offers the most advanced fisch it Script, with auto-collect and one-hit kill. Perfect for dominating any match.
 
 
 
